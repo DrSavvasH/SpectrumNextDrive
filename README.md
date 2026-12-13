@@ -13,3 +13,5 @@ One hardware caveat: my accelerator occasionally failed to boot with the USB sti
 The HTTP server is read-only and designed for a trusted local network. Please do not expose it to the Internet. No Nexus binaries or copyrighted game collections are included. Thanks to Shrek / MB Maniax for Nexus and to the Spectrum Next and AlpineNext developers.
 
 I'd welcome reports from other Next owners, particularly cold-boot/persistence tests, different USB drives and hubs, and other Nexus versions. Please include hardware/software versions and any exact errors, without sharing passwords or personal files.
+
+Savvas C Hirides, December 2026
